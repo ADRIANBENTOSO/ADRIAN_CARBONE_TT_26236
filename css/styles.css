@@ -1,0 +1,438 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.6rem;
+  background-color: #3e2723;
+  color: #faf3e0;
+
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding-top: 10rem;
+}
+
+main {
+  width: 80%;
+  margin: auto;
+  padding-bottom: 4rem;
+
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.15;
+  margin: 3rem 0 1.5rem 0;
+  color: #faf3e0;
+}
+
+h2 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  margin: 3rem 0;
+}
+
+header,
+footer {
+  background: #261613; /* Café tostado muy oscuro */
+  color: #faf3e0; /* Crema claro */
+  width: 100%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+}
+
+footer {
+  padding: 1rem 4rem;
+}
+
+.div-logo {
+  margin-left: 2rem;
+  font-weight: bold;
+}
+
+.div-logo img {
+  height: 50px;
+  width: auto;
+  display: block;
+  filter: invert(
+    1
+  ); /* Vuelve blanco el logo negro para que resalte en el header */
+}
+
+.div-marca-comercio {
+  text-align: center;
+  color: #e6a15c; /* Caramelo tostado para destacar el nombre del local */
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.logo,
+.header-nav a {
+  text-decoration: none;
+  font-size: 2.4rem;
+  color: inherit;
+  display: inline-block;
+  padding: 2rem;
+  transition: color 0.2s ease;
+}
+
+.header-nav a:hover {
+  color: #e6a15c;
+}
+
+.header-nav {
+  margin-right: 2rem;
+}
+
+.header-nav ul,
+footer .footer-list {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.footer-list li {
+  padding: 1rem;
+}
+
+.footer-list img {
+  width: 5rem;
+  padding: 0.5rem;
+}
+
+.bg-primary {
+  background-color: #3e2723;
+}
+
+.bg-secondary {
+  background-color: #e6a15c;
+}
+
+.text-light {
+  color: #faf3e0;
+}
+
+.text-dark {
+  color: #faf3e0;
+}
+
+.text-secondary {
+  color: #e6a15c;
+}
+
+.btn {
+  background: #e6a15c;
+  color: #261613;
+  border: none;
+  font-size: 1.6rem;
+  font-weight: bold;
+  padding: 1.4rem 2.2rem;
+  border-radius: 1rem;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.1s ease;
+}
+
+.btn:hover {
+  background: #d48c46;
+  transform: translateY(-2px);
+}
+
+.btn-eliminar-carrito {
+  background-color: #d96b52;
+  color: #faf3e0;
+  border: none;
+}
+
+.btn-eliminar-carrito:hover {
+  background-color: #c2563e;
+}
+
+.btn-vaciar-carrito {
+  background-color: #261613;
+  color: #faf3e0;
+  border: 1px solid #e6a15c;
+}
+
+.btn-vaciar-carrito:hover {
+  background-color: #1a0f0d;
+}
+
+/* -------------------------------------------------------------------------- */
+/*                                    HOME                                    */
+/* -------------------------------------------------------------------------- */
+.inicio {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.inicio h1 {
+  width: 100%;
+  text-align: center;
+}
+
+.parrafo {
+  width: 80%;
+  text-align: center;
+  font-size: 1.9rem;
+  line-height: 1.6;
+  padding: 1.5rem 3rem 3rem 3rem;
+  color: #eadbc8;
+}
+
+.contenedor-tarjetas {
+  display: flex;
+  justify-content: center;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+}
+/*
+.card {
+  background-color: #5d4037; 
+  width: 38rem;
+  border-radius: 1.2rem;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding-bottom: 2.2rem;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+*/
+/*pueba celulares chicos*/
+/* En la sección HOME, asegura que la tarjeta no desborde en celulares de 360px */
+.card {
+  background-color: #5d4037;
+  width: 100%;
+  max-width: 38rem;
+  border-radius: 1.2rem;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding-bottom: 2.2rem;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.35);
+}
+
+.card img {
+  width: 100%;
+  height: 28rem;
+  object-fit: cover;
+}
+
+.card h3 {
+  font-size: 1.9rem;
+  color: #faf3e0;
+  text-align: center;
+  padding: 0 1.5rem;
+}
+
+.card h4 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: #e0cbb6;
+  text-align: center;
+  padding: 0 1.5rem;
+}
+
+.card p {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #e6a15c;
+}
+
+/* -------------------------------------------------------------------------- */
+/*                                  CONTACTO                                  */
+/* -------------------------------------------------------------------------- */
+/*.body-contacto {
+  background: linear-gradient(135deg, #e9e3e3 0%, #3e2723 50%, #6d4c41 100%);
+}*/
+/*
+.body-contacto {
+  background: linear-gradient(180deg, #3e2723 0%, #5d4037 60%, #8d5b3c 100%);
+}*/
+
+.body-contacto {
+  background: radial-gradient(
+    circle at center,
+    #6d4c41 0%,
+    #3e2723 55%,
+    #261613 100%
+  );
+}
+.contacto {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.titulo-contacto {
+  margin: 2rem 0;
+}
+
+.form-contacto {
+  background-color: #5d4037;
+  color: #faf3e0;
+
+  width: 100%;
+  max-width: 50rem;
+
+  font-size: 1.8rem;
+  padding: 3rem;
+  border-radius: 1.2rem;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.grupo-input {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-bottom: 2rem;
+}
+
+.grupo-input input,
+.grupo-input textarea {
+  width: 100%;
+  padding: 1.2rem;
+  font-size: 1.6rem;
+
+  color: #261613;
+  background-color: #faf3e0;
+
+  border: 2px solid #3e2723;
+  border-radius: 0.8rem;
+
+  outline: none;
+}
+
+.grupo-input input:focus,
+.grupo-input textarea:focus {
+  border-color: #e6a15c;
+}
+
+.grupo-input textarea {
+  min-height: 10rem;
+  resize: vertical;
+}
+
+/* -------------------------------------------------------------------------- */
+/*                                   CARRITO                                  */
+/* -------------------------------------------------------------------------- */
+.mensaje-carrito-vacio {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-top: 2rem;
+  color: #eadbc8;
+}
+
+.acciones-carrito {
+  margin-top: 2rem;
+}
+
+/* -------------------------------------------------------------------------- */
+/*                                MEDIA QUERIES                               */
+/* -------------------------------------------------------------------------- */
+/*
+@media (max-width: 600px) {
+  body {
+    padding-top: 18rem;
+  }
+
+  header,
+  footer {
+    flex-direction: column;
+  }
+
+  .header-nav,
+  .div-logo {
+    margin: 0;
+  }
+}
+
+*/
+@media (max-width: 600px) {
+  body {
+    padding-top: 19rem; /* Empuja todo el contenido por debajo del header fijo */
+  }
+
+  header,
+  footer {
+    flex-direction: column;
+    padding: 0.8rem 1rem;
+  }
+
+  .header-nav,
+  .div-logo {
+    margin: 0;
+  }
+
+  .div-logo img {
+    height: 40px;
+  }
+
+  .div-marca-comercio {
+    font-size: 1.9rem;
+    margin: 0.4rem 0;
+  }
+
+  .logo,
+  .header-nav a {
+    font-size: 1.8rem;
+    padding: 0.6rem 1.2rem; /* Reduce la altura del menú en celular */
+  }
+
+  main {
+    width: 92%;
+  }
+
+  .parrafo {
+    width: 100%;
+    padding: 1rem 0 2rem 0;
+    font-size: 1.6rem;
+  }
+}

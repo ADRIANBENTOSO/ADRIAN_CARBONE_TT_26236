@@ -1,0 +1,58 @@
+[
+  {
+    "id": "1",
+    "nombre": "Molinillo de Café",
+    "precio": 24600,
+    "img": "img/molino.jpg",
+    "descripcion": "Disfrute del aroma del café"
+  },
+  {
+    "id": "2",
+    "nombre": "Café Etiopía 500 gr ",
+    "precio": 48000,
+    "img": "img/cafe-etiopia.jpg",
+    "descripcion": "Un café único por su origen"
+  },
+  {
+    "id": "3",
+    "nombre": "Té en Hebras 500gr",
+    "precio": 12600,
+    "img": "img/te-hebras.jpg",
+    "descripcion": "Verdadero té "
+  },
+  {
+    "id": "4",
+    "nombre": "Cafetera Italiana Económica",
+    "precio": 24000,
+    "img": "img/cafetera-1.jpg",
+    "descripcion": "Excelente y práctica"
+  },
+  {
+    "id": "5",
+    "nombre": "Cafetera Capsúlas",
+    "precio": 172985,
+    "img": "img/cafetera-capsulas.jpg",
+    "descripcion": "La mejor opción en cápsulas"
+  },
+  {
+    "id": "6",
+    "nombre": "Tazas y platos ",
+    "precio": 24000,
+    "img": "img/tazas-arabescos.jpg",
+    "descripcion": "Un toque de distinción"
+  },
+  {
+    "id": "7",
+    "nombre": "Vaso Vidrio Transparente",
+    "precio": 24000,
+    "img": "img/vaso.jpg",
+    "descripcion": "Ideal para cafés fríos"
+  },
+  {
+    "id": "8",
+    "nombre": "Vaso Martini",
+    "precio": 24000,
+    "img": "img/vaso-coctel.jpg",
+    "descripcion": "Siéntase JAMES BOND"
+  }
+]

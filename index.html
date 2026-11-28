@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,400;0,600;0,700;0,800;1,100;1,400;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+
+    <title>El Cafecito</title>
+    <link rel="icon" type="image/png" href="./img/icono-cafeteria.png" />
+  </head>
+  <body>
+    <header>
+      <div class="div-logo">
+        <a class="logo" href="./index.html">
+          <img src="./img/icono-cafeteria.png" alt="Logo de la tienda" />
+        </a>
+      </div>
+      <div class="div-marca-comercio">
+        <h1>El Cafecito de Adrián</h1>
+      </div>
+
+      <nav class="header-nav">
+        <ul>
+          <li><a href="./index.html">Inicio</a></li>
+          <li><a href="./pages/contacto.html">Contacto</a></li>
+          <li>
+            <a href="./pages/carrito.html" class="carrito-icono"
+              >🛒<span id="contador-carrito"></span
+            ></a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="inicio">
+        <h1>¡Bienvenidos al Cafecito de Adrián!</h1>
+        <p class="parrafo">
+          Descubrí el placer de preparar tu infusión perfecta en casa.
+          Seleccionamos granos de especialidad, té en hebras, cafeteras y
+          accesorios diseñados para transformar cada taza en un momento único.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="titulo-productos text-secondary">Nuestros productos</h2>
+
+        <div id="contenedor-tarjetas" class="contenedor-tarjetas"></div>
+      </section>
+    </main>
+    <footer>
+      <p>SITIO DESARROLLADO POR CARBONE ADRIAN FRANCISCO PARA TALENTO TETCH</p>
+      <nav>
+        <ul class="footer-list">
+          <li><img src="./img/whatsapp.png" alt="logo-whatsapp" /></li>
+          <li><img src="./img/social.png" alt="logo-instagram" /></li>
+        </ul>
+      </nav>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="./js/index.js" type="module"></script>
+  </body>
+</html>

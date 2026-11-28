@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carrito</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="div-logo">
+        <a class="logo" href="../index.html">
+          <img src="../img/icono-cafeteria.png" alt="Logo de la tienda" />
+        </a>
+      </div>
+      <div class="div-marca-comercio">
+        <link rel="icon" type="image/png" href="../img/icono-cafeteria.png" />
+        <h1>El Cafecito de Adrián</h1>
+      </div>
+
+      <nav class="header-nav">
+        <ul>
+          <li>
+            <a href="../index.html">Home</a>
+          </li>
+          <li>
+            <a href="./contacto.html">Contacto</a>
+          </li>
+          <!--👉 Agregar un link al carrito, con un ID para el contador -->
+          <li>
+            <a href="./carrito.html" class="carrito-icono">
+              🛒 <span id="contador-carrito"></span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Carrito de compras</h1>
+      <section id="contenedor-carrito" class="contenedor-tarjetas"></section>
+      <div id="acciones-carrito" class="acciones-carrito"></div>
+      <section id="resumen-carrito"></section>
+    </main>
+    <footer class="footer">
+      <p>SITIO DESARROLLADO POR CARBONE ADRIAN FRANCISCO PARA TALENTO TETCH</p>
+      <nav>
+        <ul class="footer-list">
+          <li><img src="../img/whatsapp.png" alt="logo-whatsapp" /></li>
+          <li><img src="../img/social.png" alt="logo-instagram" /></li>
+        </ul>
+      </nav>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="../js/carrito.js" type="module"></script>
+  </body>
+</html>
